@@ -1,4 +1,4 @@
-# Marketing A/B Testing – Advertising Campaign Effectiveness
+# Marketing A/B Testing - Advertising Campaign Effectiveness
 
 An exploratory data analysis and A/B testing project using Python and the Kaggle Marketing A/B Testing dataset.
 
